@@ -1,0 +1,4 @@
+interface:
+  display_name: "DHgate 活动海报制作"
+  short_description: "从认可视觉与真实商品到可编辑源稿、多尺寸排版、逐张验收和版本交付"
+  default_prompt: "使用 $dhgate-poster-agent，先读随包视觉知识与案例，再根据我给的文案、商品和参考 PSD 出三版完整视觉供选稿。"

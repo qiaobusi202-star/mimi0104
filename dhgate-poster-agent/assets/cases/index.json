@@ -1,0 +1,130 @@
+{
+  "cases": [
+    {
+      "file": "bags-sage.png",
+      "label": "包袋_鼠尾草绿",
+      "sha256": "cbbd2266a96cfe6944cab389714eb01e5b44b46c8ff2f312176f95dd72467a83",
+      "original_source_relative_to_user_project": "WEST_COAST_鼠尾草绿_全尺寸自适应.psd",
+      "original_source_sha256": "59d91874a621f3a596fcfc65c5535b0f32010c412014d7da7f8433a81cb7ac7b",
+      "observed": "2026-10-30",
+      "rights": "Internal reference only; original PSD not distributed."
+    },
+    {
+      "file": "boots-b-v4.png",
+      "label": "秋靴_B_V4",
+      "sha256": "1b60b1ee7da2c1a507736a66e6636dbbc98beb160a9187cf21930e6e17d9e141",
+      "original_source_relative_to_user_project": "美西秋季换靴首发/PSD交付_修订V4/B紫色/WEST_COAST_FALL_BOOTS_B_多尺寸自适应.psd",
+      "original_source_sha256": "ded50389c65c598f8452c177d5c4c7dc0ecccc979382587154f114e28ba35c0e",
+      "observed": "2026-10-30",
+      "rights": "Internal reference only; original PSD not distributed."
+    },
+    {
+      "file": "stationery-latest.png",
+      "label": "文具_最新主PSD",
+      "sha256": "63cb8883a28103513be673780d15f10541589777f1f88506cdc7b71f28ff47bf",
+      "original_source_relative_to_user_project": "阳光文具促销/PSD正式交付/DAILY_STATIONERY_八尺寸自适应.psd",
+      "original_source_sha256": "1dbcbd247754232f3d6b3442441507ed921cd5027b33a6187a77875c61678096",
+      "observed": "2026-10-30",
+      "rights": "Internal reference only; original PSD not distributed."
+    },
+    {
+      "file": "thanksgiving-latest.png",
+      "label": "感恩节_最新主PSD",
+      "sha256": "f3370957e56fefa24725486f61b7606b4c4ddc63f55c5c24b6c927813860fc74",
+      "original_source_relative_to_user_project": "感恩节探亲与度假出行包袋/正式源文件/THANKSGIVING_TRAVEL_BAGS_四尺寸可编辑.psd",
+      "original_source_sha256": "bf5e29d42b939ad6f4c8fd41c43e6875df43fd7298b6c2cd346cda979a09911e",
+      "observed": "2026-10-30",
+      "rights": "Internal reference only; original PSD not distributed."
+    },
+    {
+      "file": "reset-t3-v2.png",
+      "label": "情绪解压_T3_V2",
+      "sha256": "ed6075573c28c9a88cc33c4a795c46e5fec41652e09fde397e630749ddabfa4c",
+      "original_source_relative_to_user_project": "3C家居_蓝色情绪解压/正式设计稿_T3/EMOTIONAL_RESET_HEALING_六尺寸可编辑.psd",
+      "original_source_sha256": "9d78e0cea8d47c3500255cd8f72b70e9ac0cda6a19e10ba8b850d9af14dc1d65",
+      "observed": "2026-10-30",
+      "rights": "Internal reference only; original PSD not distributed."
+    },
+    {
+      "file": "heroes-v5.png",
+      "label": "复联_单行标题V5",
+      "sha256": "9bb5725956bde2e1d5263d7e7ef27ccb85bada7ffaf3b55a05ed63e3fdc89d93",
+      "original_source_relative_to_user_project": "3C家居_11.5IP上新_复联五/单行标题V5/When_Heroes_Unite_六尺寸可编辑.psd",
+      "original_source_sha256": "1bc5355c332b4f967346103e2002b9a37e55477f1970a0e75a27002966e253e4",
+      "observed": "2026-10-30",
+      "rights": "Internal reference only; original PSD not distributed."
+    },
+    {
+      "file": "winter-delivery-v4.png",
+      "label": "早冬_交付V4",
+      "sha256": "f2685f2abe05f3d0dc570cbec0601fbdb0d93d97e870d59f5130d647c880d37a",
+      "original_source_relative_to_user_project": "早冬时尚_紧凑合格稿风格_V3/单PSD交付_V4/早冬时尚_六尺寸多画板_可编辑_V4.psd",
+      "original_source_sha256": "172e0838038f30691019dbc067753cc8faa6282fba94400f0f2f30dfc5a8f42b",
+      "observed": "2026-10-30",
+      "rights": "Internal reference only; original PSD not distributed."
+    },
+    {
+      "file": "winter-later-save.png",
+      "label": "早冬_后期另存稿",
+      "sha256": "aed881a1605050b492d492a5d95acd17555f77d51b58ef3edaacb731e0d5a17f",
+      "original_source_relative_to_user_project": "早冬时尚_紧凑合格稿风格_V3/时尚秋冬男女装宴会/时尚秋冬男女装宴会.psd",
+      "original_source_sha256": "aa891a07c47280689c701118e3b68676deb92a30f03b25d37b27997b61c71a43",
+      "observed": "2026-10-30",
+      "rights": "Internal reference only; original PSD not distributed."
+    },
+    {
+      "file": "winter-holiday.jpg",
+      "label": "冬季节日穿搭 · 松绿奶白",
+      "sha256": "553773966b10a293c3c8f753d0d9bcf386b3ac24e9fab74612f4b9df92f7ee6c",
+      "original_source_relative_to_user_project": "冬季节日穿搭_20261208/冬季节日缤纷穿搭12.22/688x940.png",
+      "original_source_sha256": "566c43ecabec1e7452418fc00d6c6c3f4b236c8b450753702b4ed9ed46201818",
+      "observed": "2026-12-09",
+      "rights": "Historical visual reference; original PSD and product assets not distributed."
+    },
+    {
+      "file": "nye-heels.jpg",
+      "label": "跨年夜鞋履 · 深蓝银带",
+      "sha256": "eddb5521c13b07aef8ce5390033a710241b05e072692d5be5b43929928ba67d1",
+      "original_source_relative_to_user_project": "跨年派对鞋履_20261208/正式制作/跨年夜派对高跟鞋 12月19日/688x940.png",
+      "original_source_sha256": "247331b3bfcf05e471a64921635f69d02aaa002d075ddf9eecd5e291cf04e62a",
+      "observed": "2026-12-09",
+      "rights": "Historical visual reference; original PSD and product assets not distributed."
+    },
+    {
+      "file": "outdoor-car.jpg",
+      "label": "秋冬户外出行 · 车内暖光",
+      "sha256": "546871e3e3ebd237a161c1fb01e44f05f4a87a4ed45a683f49e278984675b771",
+      "original_source_relative_to_user_project": "秋冬出行_重新设计_20261207/八尺寸制作/【3c家居】12.18 秋冬季户外出行/688x940.png",
+      "original_source_sha256": "35c30bed7e10919f8d5d6feb6700bdacb703e8d0e4698e63c612c2b49fc24322",
+      "observed": "2026-12-09",
+      "rights": "Historical visual reference; original PSD and product assets not distributed."
+    },
+    {
+      "file": "warm-light.jpg",
+      "label": "秋冬暖光家居 · 焦糖阅读角",
+      "sha256": "19105c5162325f4e00cad31b7a5c76d6c708158bb92a917ffa1e2fbe96f21a98",
+      "original_source_relative_to_user_project": "秋冬暖光家居_20261204_室内场景/【3c家居】12.11 户外灯具/688x940.png",
+      "original_source_sha256": "4116761f5907bae9551853c36a64a54f2ee32a7a8d2f99a5d3a44cfed9f455b2",
+      "observed": "2026-12-09",
+      "rights": "Historical visual reference; original PSD and product assets not distributed."
+    },
+    {
+      "file": "stationery-fountain.jpg",
+      "label": "文具 · 钢笔礼盒手写三行版",
+      "sha256": "9c22d251bac163e9f2a76a3e27db0a5123f09b9adf8fc6ed659f520070e69517",
+      "original_source_relative_to_user_project": "阳光文具促销_新一轮_20261203/正式制作_钢笔礼盒/文具/Daily_Stationery_688x940.png",
+      "original_source_sha256": "8479b88189f610c6b912aa36bf2d8b5d29ec73a521d6fa166ede477f7df98f83",
+      "observed": "2026-12-09",
+      "rights": "Historical visual reference; original PSD and product assets not distributed."
+    },
+    {
+      "file": "kitchen-terracotta.jpg",
+      "label": "厨房锅具 · 陶土暖调 V3",
+      "sha256": "771510aee69dd2ee2599816772d4edf14ca1a9a0ceca1cde76933a9643bfc9b9",
+      "original_source_relative_to_user_project": "厨房锅具促销_20261203/【3C家居】12.11  厨房用品大促(APP开屏+PC顶通+PUSH+EDM）/Kitchen_Essentials_Sale_688x940.png",
+      "original_source_sha256": "aea956496972ac90ef87e33ca7722fbe95ac21ee1cde349dc1962e87851bfab1",
+      "observed": "2026-12-09",
+      "rights": "Historical visual reference; original PSD and product assets not distributed."
+    }
+  ]
+}

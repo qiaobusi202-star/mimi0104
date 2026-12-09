@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "Pipeline Sample - Not a Campaign",
+  "output_dir": "sample-output-v1",
+  "master_name": "pipeline-sample.psd",
+  "artboards": [
+    {"id": "688x940", "width": 688, "height": 940, "origin": [0, 0], "background": "FFF7E6", "layers": [
+      {"id": "accent", "type": "polygon", "points": [[0, 510], [688, 450], [688, 850], [0, 910]], "color": "F2CCA5"},
+      {"id": "headline", "type": "text", "text": "Pipeline Sample", "font": "Arial-BoldMT", "size": 60, "x": 70, "y": 90, "color": "472515"},
+      {"id": "offer", "type": "text", "text": "Not a campaign", "font": "ArialMT", "size": 28, "x": 70, "y": 180, "color": "472515"}
+    ]},
+    {"id": "1500x500", "width": 1500, "height": 500, "origin": [800, 0], "background": "FFF7E6", "layers": [
+      {"id": "accent", "type": "rect", "x": 950, "y": 0, "width": 550, "height": 500, "color": "F2CCA5"},
+      {"id": "headline", "type": "text", "text": "Pipeline Sample", "font": "Arial-BoldMT", "size": 80, "x": 80, "y": 100, "color": "472515"}
+    ]}
+  ],
+  "edit_test": {"replace_layer_id": "headline", "latin_font": "Arial-BoldMT", "cjk_font": "MicrosoftYaHei", "latin_text": "ABCxyz 2026 $50 70%", "cjk_text": "新增中文测试 春季出行 家居生活"}
+}

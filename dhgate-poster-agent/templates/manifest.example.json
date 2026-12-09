@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "version": "v1",
+  "parent_version": null,
+  "source_files": [{"path": "sources/main.psd", "sha256": "REPLACE_WITH_ACTUAL_SHA256"}],
+  "exports": [{"path": "exports/688x940.png", "sha256": "REPLACE_WITH_ACTUAL_SHA256", "width": 688, "height": 940}],
+  "support_files": [],
+  "notes": "只列本次交付文件，使用当前文件实际哈希；示例不能直接通过QA。"
+}

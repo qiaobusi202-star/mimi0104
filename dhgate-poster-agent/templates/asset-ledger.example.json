@@ -1,0 +1,4 @@
+{
+  "schema_version": 1,
+  "assets": [{"id": "product-01", "path": "inputs/product-01.png", "source_type": "user_upload", "source_url": null, "sha256": null, "rights": "user_supplied_scope", "generated": false, "preserves_original_pixels": true, "complete_outline": null, "independent_scope": "one_product", "notes": "待实际检查。"}]
+}

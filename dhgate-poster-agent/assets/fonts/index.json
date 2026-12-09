@@ -1,0 +1,31 @@
+{
+  "fonts": [
+    {
+      "path": "assets/fonts/barlow-condensed/BarlowCondensed-BlackItalic.ttf",
+      "sha256": "e1ed5d7e50c6a4498454d40509ce2362384a2c7870df3418fdbd010f81dffad3",
+      "source": "https://github.com/google/fonts/tree/main/ofl/barlowcondensed",
+      "license": "SIL Open Font License 1.1; bundled next to font",
+      "coverage": "Latin; inspect cmap and target editor; do not claim CJK coverage"
+    },
+    {
+      "path": "assets/fonts/league-spartan/LeagueSpartan-Black.ttf",
+      "sha256": "7a5d64215b52149add1fc2882739a442ef6eb96f1263f2c25aae5ccac43440fb",
+      "source": "https://github.com/theleagueof/league-spartan",
+      "license": "SIL Open Font License 1.1; bundled next to font",
+      "coverage": "Latin; inspect cmap and target editor; do not claim CJK coverage"
+    },
+    {
+      "path": "assets/fonts/league-spartan/LeagueSpartan-Bold.ttf",
+      "sha256": "c290a7cd8a6ea6cc60660403a4b35acedaeeefc957170ae09d2a42a8e5cfd100",
+      "source": "https://github.com/theleagueof/league-spartan",
+      "license": "SIL Open Font License 1.1; bundled next to font",
+      "coverage": "Latin; inspect cmap and target editor; do not claim CJK coverage"
+    }
+  ],
+  "system_fonts_not_bundled": [
+    "Arial",
+    "Times New Roman",
+    "Bahnschrift",
+    "Microsoft YaHei"
+  ]
+}

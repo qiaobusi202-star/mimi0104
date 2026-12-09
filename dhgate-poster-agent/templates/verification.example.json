@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "brief_sha256": null,
+  "manifest_sha256": null,
+  "checks": [
+    {"id": "copy", "status": "pending", "method": "actual_export_vs_brief", "observer": null, "evidence": [], "artifact_sha256": null, "detail": "逐尺寸核对原文、数字、标点与大小写。"},
+    {"id": "native_text", "status": "pending", "method": "target_editor_inspection", "observer": null, "evidence": [], "artifact_sha256": null, "detail": "在目标软件核对原生文本和实际字体。"},
+    {"id": "font_edit", "status": "pending", "method": "isolated_copy_edit_save_reopen", "observer": null, "evidence": [], "artifact_sha256": null, "detail": "副本替换原标题并加入新英文数字及显式中文字体，保存重开，检查无缺字或回退。"},
+    {"id": "reopen", "status": "pending", "method": "actual_save_close_reopen", "observer": null, "evidence": [], "artifact_sha256": null, "detail": "记录目标软件、版本、真实保存关闭重开结果。"},
+    {"id": "visual", "status": "pending", "method": "all_artboards_actual_size_and_100_percent", "observer": null, "evidence": [], "artifact_sha256": null, "detail": "逐张看图，检查遮挡、主体完整、字形与装饰。"},
+    {"id": "object_independence", "status": "pending", "method": "hide_move_objects_in_copy", "observer": null, "evidence": [], "artifact_sha256": null, "detail": "按需求逐对象实际移动和隐藏，说明组合边界。"},
+    {"id": "cta", "status": "pending", "method": "brief_vs_actual_buttons", "observer": null, "evidence": [], "artifact_sha256": null, "detail": "无按钮的需求也需确认实际未增加CTA。"}
+  ]
+}

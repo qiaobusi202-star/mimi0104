@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "project_id": "winter-bags",
+  "theme": "Winter Travel Bags",
+  "copy": [{"id": "headline", "text": "Winter Travel Bags", "role": "headline"}, {"id": "offer", "text": "Up to 45% Off", "role": "offer"}],
+  "sizes": [{"width": 688, "height": 940, "cta": false}, {"width": 750, "height": 1624, "cta": true}, {"width": 2560, "height": 35, "cta": true}],
+  "target_format": "psd",
+  "source_fidelity": "original_pixels",
+  "editable_objects": ["text", "background", "each_product", "decorations"],
+  "reference": {"path": null, "selection_evidence": null},
+  "instructions": "这是结构示例，不是未经确认可使用的活动信息。"
+}

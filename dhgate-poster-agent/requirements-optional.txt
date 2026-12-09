@@ -1,0 +1,5 @@
+# Core CLI and tests use Python standard library only.
+# Install these only for image contact sheets, PSD inspection, or font audits.
+Pillow>=10.0
+psd-tools>=1.10
+fonttools>=4.50
